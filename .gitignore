@@ -1,0 +1,15 @@
+# Sensitive tokens
+github token/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist-web/
+src-tauri/target/
+TimerShutdown.exe
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
